@@ -29,32 +29,56 @@ I build web applications and services in TypeScript. I design the architecture, 
 ### Yuke LLC · Full Stack Developer
 **Apr 2026 - Present**
 
-I build web applications, APIs and automation tools. For Zeroutil, I built a Hono API that queues media jobs with BullMQ and Redis, runs FFmpeg and cleans up temporary files. I manage servers, containerize applications and automate releases. I also maintain four browser extensions.
+- Built Zeroutil with Astro and Preact. Most of its 53 tools across 16 categories process files directly in the browser, so users can keep their files on their devices.
+- Developed a Hono API for audio and video processing. Queued FFmpeg jobs with BullMQ and Redis and automated temporary file cleanup after each job.
+- Built HQ to manage projects and tasks. Connected coding agents to project context through the Model Context Protocol (MCP).
+- Standardized Docker deployments with Nginx and GitHub Actions. Automated release builds and configured production servers.
+- Maintain 4 browser extensions. Localized Save Image As Type for 52 locales and TheTab for 55. The products reached 10,000 and 2,000 Chrome users respectively.
+- Maintain roughly 2,400 automated test cases across these 2 products with Vitest and Playwright. Built a documentation site with Nuxt Content to explain TheTab features to users.
 
 ### 3205.team · Full Stack Developer
 **Jul 2024 - Apr 2026**
 
-I built Nuxt and Next.js applications and NestJS APIs, optimized PostgreSQL queries and added Redis caching and background queues. I designed a content editor, shipped Electron apps and maintained an extension with about one million users. Later, I coordinated two teams while continuing to write and review code.
+- Built Nuxt and Next.js applications backed by NestJS APIs. Optimized PostgreSQL queries and cached responses in Redis.
+- Replaced sequential requests on a search engine optimization (SEO) platform with BullMQ and Redis queues. Users could submit multiple jobs in one batch and track each in real time instead of waiting between requests.
+- Designed a content editor that generated text section by section through OpenAI and OpenRouter. Authors could review and edit each section in context. Built internal MCP servers and automated workflows with n8n.
+- Shipped Electron applications with offline access and automatic updates on 3 operating systems: Windows, macOS and Linux.
+- Used product analytics, store reviews and competitor research to prioritize features. The extension portfolio's user base grew by approximately 50% during this period.
+- Maintained an extension with about 1 million users across 4 browsers and shipped 3 new extensions that reached approximately 50,000 users combined.
+- Coordinated release planning for 2 teams of 5 using agile methodologies (Scrum). Onboarded and mentored 2 developers, conducted code reviews and documented architectural decisions in the team's knowledge base.
+- Set up continuous integration and continuous deployment (CI/CD) pipelines to automate builds and releases.
 
-### Quantum · Frontend Developer
+### Quantum · Frontend Developer (freelance)
 **Feb 2025 - Jun 2025**
 
-I built the workout editor with Vue 3, TypeScript and Pinia. I worked with a designer and a backend developer on the exercise forms, training plans and API integration.
+- Built the Vue 3 and TypeScript workout editor for a fitness platform's admin panel as part of a 4-person team.
+- Implemented 2 connected workflows: editing exercises and assembling personalized training plans.
+- Managed changes to training plans in Pinia so the editor could track exercise selections and edits.
+- Mapped the exercise forms to the backend API and submitted plan updates directly from the editor.
 
 ### SOTNIKOV - Digital Studio · Frontend Developer
 **Feb 2024 - Oct 2024**
 
-I built client dashboards in Vue and React from Figma designs and API documentation. I implemented interactive charts with ECharts and Chart.js, filtering, sorting and loading states.
+- Built Vue and React dashboards from Figma designs and API specifications.
+- Converted API responses into interactive charts using 2 visualization libraries, ECharts and Chart.js.
+- Implemented filtering and sorting so clients could compare records without leaving the dashboard.
+- Cached responses with TanStack Query so repeat views could reuse data instead of fetching it again.
 
 ### Axiom Pro · Frontend Developer (outstaffed)
 **Aug 2024**
 
-I joined a US product team for a short assignment on a Vue and Laravel application. I updated Pug and Blade templates, REST endpoints and MySQL queries.
+- Completed a 9-day contract for a US product team, contributing 53 hours to a Vue and Laravel application.
+- Updated Vue templates written in Pug and server-rendered views in Laravel Blade.
+- Modified REST API endpoints used by the Vue frontend.
+- Updated MySQL queries in the Laravel backend.
 
-### 365 Media Group · Frontend Developer
+### 365 Media Group · Frontend Developer (freelance)
 **Aug 2023 - Sep 2023**
 
-I worked on a football club’s merchandise store built with Nuxt 2 and Vuex. I added animations, fixed server rendering issues with third-party scripts and shipped changes through GitLab CI.
+- Took over frontend development for a football club's merchandise store built with Nuxt 2 and Vuex.
+- Added interface animations and fixed bugs in the existing Vue and Pug storefront.
+- Traced server-side rendering failures to third-party scripts and fixed their integration.
+- Released changes through 3 environments using GitLab CI: development, testing and production.
 
 ## About me
 
